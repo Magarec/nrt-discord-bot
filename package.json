@@ -1,0 +1,15 @@
+{
+  "name": "nrt-discord-setup-bot-supabase",
+  "version": "2.0.0",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "start": "node src/index.js",
+    "deploy": "node src/deploy-commands.js"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.49.1",
+    "discord.js": "^14.26.2",
+    "dotenv": "^16.4.7"
+  }
+}
